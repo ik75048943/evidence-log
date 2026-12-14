@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ik75048943.github.io/evidence-log/sitemap.xml
