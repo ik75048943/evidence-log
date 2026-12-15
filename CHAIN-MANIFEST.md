@@ -918,3 +918,27 @@ On the principal's order (December 15, 2026, ~14:07 EST — get the website up a
 | 466 | `site-v2/sitemap.xml` | `61f424e93d7b6ed325f068619ae7a9b980367e4f5be54a753b90fb10c90d3eed` | `f378c777ea72005951b976f9329ddaa62449c4159f152e91721824d1c3f7994f` |
 
 **CHAIN HEAD (L466, current): `f378c777ea72005951b976f9329ddaa62449c4159f152e91721824d1c3f7994f`** — supersedes the L404 head above for the package as extended December 15, 2026 (the Network build); the L404 head remains the correct head for links 1–404 standing alone on the governing lineage, and every prior head and fork-section head remains the correct head of its own preserved section. Published on `site-v2/chain.html`.
+
+## Addendum — December 15, 2026 (verified business addresses) — **PENDING PUSH**
+
+Staged December 15, 2026, after the Network build above was dispatched for publication, on the desk's email research of the same date. **This addendum is PENDING PUSH: it has not been published. The governing chain head remains L466 (`f378c777…`) until the push carrying the files below executes; the links below are computed over the staged files in this tree, in the chain's own formula, and take effect on publication.** Links 1–466 stand untouched. `site-v2/chain.html` is not revised in this staging — it publishes the governing head and is revised when the push lands (chain.html is not itself chained, per the standing precedent). The staging note for this batch is `site-v2/SITE-ADDENDUM-2026-12-15.md` (an internal paper; not chained, per the Scope section's treatment of internal papers).
+
+What the batch carries — three published business addresses verified by the desk (email research, December 15, 2026); that published-business grade is the basis for printing them, and no private personal address is carried:
+
+- `site-v2/network/colin-doylend.html` — **revised**: the prior version's "no business email address is held" line is replaced. The entry now carries **colin@dmgblockchain.com**, published in DMG Blockchain Solutions' own Globe Newswire release of December 4, 2025 (read on nasdaq.com), which names him Head of Business Relationships at that company. The prior version stands chained at L416.
+- `site-v2/network/dmg-blockchain-solutions.html` — **NEW** organization page: DMG Blockchain Solutions Inc., carrying **investors@dmgblockchain.com** as the company contact of record, cross-linked to and from the Doylend entry.
+- `site-v2/network/martin-rohlander.html` — **revised**: adds **mr@nutz-mein-netzwerk.jetzt**, the business address published on his own firm's privacy page. The prior version stands chained at L441.
+- `site-v2/network.html` — **revised**: DMG Blockchain Solutions added to the organizations index and to the page's JSON-LD ItemList (position 60).
+- `site-v2/sitemap.xml` — **revised**: the DMG page added (75 URLs).
+
+Audits at staging: claimant's surname over the changed and new files: ZERO · barred identifiers: ZERO · the three addresses are the only email addresses added, each published-business as graded above.
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 467 | `site-v2/network.html` | `384dd481b7ed8a4d3ffc273cf508bafbc9d88fdce3b7c40025e6d6de15cbea1d` | `c5c26093c56ba1115795ff18ef7d7cbea29247152be1ffa334bde9af3cb767c1` |
+| 468 | `site-v2/network/colin-doylend.html` | `0383a54feaeca5ac1c81e194c1112184970861a563d145c81581a2178eb79c86` | `e8fc0114817fa8321a8f2868c0f6487a82cd2181a114829fc2522816832453e7` |
+| 469 | `site-v2/network/dmg-blockchain-solutions.html` | `ffd8397c4cab2de66f896bb65bfd97fa8a3e6a3b4aae98d200c32140d2862aca` | `d1717176faa3134a39a4d8a67e616c1aed5c0eaa45b1311918e04c7bdd3511e4` |
+| 470 | `site-v2/network/martin-rohlander.html` | `812c0b81be0dc94905b287ee3c62d25dc27d9f5f6fe59f1bcd3201c919e499ec` | `d5fa5eb7c7afbd50d5000a35b1c96058056e73525094d6971c105be0dced98ba` |
+| 471 | `site-v2/sitemap.xml` | `abd9cd80a484526cdfea946bf3cb3972bf85e414be84533e1b8d733b3d8b6231` | `f4b8cb40dbc2c801a3097e3f0f8e526efaedb6fbc129c86d4eb49428ac41928e` |
+
+**PENDING CHAIN HEAD (L471, effective on push): `f4b8cb40dbc2c801a3097e3f0f8e526efaedb6fbc129c86d4eb49428ac41928e`** — when the push carrying the five files above executes, this head supersedes the L466 head for the package as extended; until then L466 governs, and the L466 head remains the correct head for links 1–466 standing alone, as every prior head remains the correct head of its own preserved section.
