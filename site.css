@@ -1,0 +1,39 @@
+/* Iron Kingdom IP LLC — Evidence Log: shared site treatment.
+   Added December 15, 2026 (presentation upgrade): one black-and-gold system
+   across every page — square corners, crest header, the plain-words layer,
+   counters, routing cards, video, and the bottom button bar.
+   Presentation only: this sheet changes no page's words. */
+
+body{padding-bottom:76px}
+header img{max-width:160px;height:auto}
+.card{border-radius:0}
+video{border-radius:0}
+
+/* The plain-words layer — first on every page, above the formal record. */
+.plainlead{background:#17171b;border:1px solid #c9a227;border-left:6px solid #c9a227;padding:16px 18px;margin:18px 0 8px}
+.plainkick{font-size:.78rem;letter-spacing:.22em;color:#c9a227;margin:0 0 .35em;font-weight:bold}
+.plainhead{font-size:1.28rem;line-height:1.35;color:#f2ead2;margin:0 0 .35em;font-weight:bold}
+.plainlead p{margin:.3em 0}
+
+/* Home-page front door. */
+.hero{padding:26px 0 4px;text-align:left}
+.herotitle{font-size:2.05rem;line-height:1.2;color:#f2ead2;margin:.15em 0 .3em}
+.herosub{font-size:1.06rem;color:#e8e6e1;max-width:62ch}
+.counters{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}
+.counter{flex:1 1 150px;background:#17171b;border:1px solid #3a3a40;border-top:3px solid #c9a227;padding:12px 14px;text-align:center}
+.cnum{display:block;font-size:2.1rem;color:#e3c964;line-height:1.1}
+.clab{display:block;font-size:.82rem;color:#b9b4a8;margin-top:.3em}
+.cardgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:14px 0}
+.navcard{display:block;background:#17171b;border:1px solid #3a3a40;padding:14px 16px;text-decoration:none}
+.navcard:hover{border-color:#c9a227}
+.navcard strong{display:block;color:#f2ead2;font-size:1.05rem;margin-bottom:.25em}
+.navcard span{color:#b9b4a8;font-size:.9rem}
+.videogrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:14px 0}
+.videogrid figure{margin:0}
+.videogrid video{width:100%;border:1px solid #3a3a40;background:#000}
+.videogrid figcaption{color:#b9b4a8;font-size:.9rem;margin-top:.4em}
+
+/* The bottom button bar — on every page, always within reach. */
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;background:#0e0e10;border-top:3px solid #c9a227;padding:8px 10px}
+.bottombar a{background:#17171b;border:1px solid #c9a227;color:#e3c964;text-decoration:none;padding:7px 13px;font-size:.9rem}
+.bottombar a:hover{background:#c9a227;color:#0e0e10}

@@ -3,12 +3,10 @@
 Static site source for the Iron Kingdom IP LLC public evidence page, built from
 WEBSITE-BUILD-ORDER.md (evidence-log-send-2026-12-13). Contents:
 
-STAGING NOTE (December 14, 2026): this `site-v2/` tree is the full build-out
-staged beside the live `site/` tree, because the `site/` folder carries a
-flagged .git working tree and the desk's write into it awaits the principal's
-plain-words go-ahead to process that folder. On his go-ahead, this tree
-replaces `site/` (or is merged into it) and the publish hand-step below runs
-on the merged tree. Nothing in this tree is published yet.
+PUBLISHED (corrected December 15, 2026): this `site-v2/` tree IS the published
+site — it is live at https://ik75048943.github.io/evidence-log/ — and further
+batches stage here before each push. (This note corrects the December 14, 2026
+staging note above, which said nothing in this tree was published yet.)
 
 - `index.html` — the public record notice page (expanded December 14, 2026: timeline, record, respondent, apparatus, asserted-grounds, and hash-chain sections; the printed evidence-log PDF hash corrected to the current file, 8743bbdf…)
 - `timeline.html` — Timeline of Record (added December 14, 2026): visual vertical timeline, settled record only, header counters 574 days / 13,776 hours (from May 19, 2025) and 573 / 13,752 (from May 20, 2025), computed December 14, 2026
@@ -30,15 +28,15 @@ principal appears anywhere in this tree (scanned: ZERO).
 
 ## Publish state
 
-PUBLISH PENDING — this tree is ready to push to a public repository under the
-ik75048943 GitHub account (repository name: `evidence-log`). The sending desk
-holds no working GitHub credential in its environment, so the push is a single
-hand-step for the account holder:
+PUBLISHED — this tree was pushed to the public repository `evidence-log`
+under the ik75048943 GitHub account and is live at the address in step 4 below.
+The sending desk holds no working GitHub credential in its environment, so
+each further push is a single hand-step for the account holder:
 
 1. Create a public repository named `evidence-log` under ik75048943.
 2. Push this folder's contents to the repository's default branch.
 3. In the repository settings, enable GitHub Pages from the default branch root.
 4. The page goes live at https://ik75048943.github.io/evidence-log/
 
-Until that push happens, the live URL does not exist and no document in this
-package claims it does.
+The live URL is the public face of this record; the repository is back-end
+only, and public links always point to the website, never to the repo.
