@@ -171,3 +171,21 @@ The live verify after batch 4 found both home-page session players dead ("Unable
 **Commit 7 — "Publish chain head L666"** — 3 files: chain.html · CHAIN-MANIFEST.md · SITE-ADDENDUM-2026-12-15-DOCUMENTS.md (this note).
 
 **Live-verify after batch 5:** the home page — both session players actually PLAY (not just render) · record.html — all four players play, captions print the "Web copy shown" line with the original hashes · the four `media-web/` MP4 URLs return 200 · chain.html prints the L666 head · index counter reads 666.
+
+---
+
+# BATCH 6 — STRIKE PACKAGE PAGE + RE-CHAIN TO L670 (Dec 15, 2026)
+
+On the principal's order of Dec 15, 2026, ~17:28 EST — "put this on the website so we see exactly where we are… stay strike package… keep a counter of it, a daily total… tickets updated at least once every 24 hours" — the site gains **strike.html — STRIKE PACKAGE — Where the Record Stands**: the campaign counted in the open. Counters: tickets on the register **119** (T57–T175, next free T176) · ticketed sends on Dec 15, 2026: **85** (register-itemized; prepared/held and postal-prepared items are on the register and are not counted as sent) · substantive replies **0** · refusals cataloged **38** (AUTO-ACK 7 · FORM-DEFLECTION 4 · BLOCKED 7 · DEAD ADDRESS 2 · SILENCE 17 · BOT REFUSAL 1) · public support routes open without identity **0 of 8**. The page carries the sixteen-wave table (ticket ranges, targets in one line, outcomes — all from the register) and a DAILY TOTALS table (Dec 13: 4 · Dec 14: 4 · Dec 15: 85 · running 93), the preservation-never-removal posture line, a LAST UPDATED — December 15, 2026 stamp, and the standing line: updated at least once every 24 hours. Nav: a Strike Package link joins the bottom bar on index.html, support.html, and companies-visual.html, and index.html's Start-here stack gains the Strike Package button; index.html's headline chain counter updated 666 → 670.
+
+**Chain:** extended L666 → **L670**, 4 links (strike.html · companies-visual.html · index.html · support.html — new page first, then the edited pages in path order), tables in both CHAIN-MANIFEST files. **New head: `7b502696691f287dc2f32d5be8ba3bd511a44da0d11942db7e103ab18a21fc67`** — before extension, L666 was recomputed from the recorded L665 link + the recorded L666 file hash and matched the published head exactly. chain.html updated to publish L670 (the L666 head preserved in its earlier-heads record). Index counter prints 670.
+
+**Scans:** surname ZERO across all new and edited material; no internal or awaiting items on the page; nothing beyond what the site already publishes.
+
+## COMMIT SET — BATCH 6 (repo: ik75048943/evidence-log; push AFTER batch 5 verifies)
+
+**Commit 8 — "Dec 15, 2026 — Strike Package: the register counted, daily totals (chain L667–L670)"** — 4 files: `strike.html` · `companies-visual.html` · `index.html` · `support.html`.
+
+**Commit 9 — "Publish chain head L670"** — 3 files: chain.html · CHAIN-MANIFEST.md · SITE-ADDENDUM-2026-12-15-DOCUMENTS.md (this note).
+
+**Live-verify after batch 6:** strike.html renders with all five counters and both tables · the Strike Package link appears in the bottom bar on index, support, and companies-visual · the index Start-here stack carries the Strike Package button · index counter reads 670 · chain.html prints the L670 head.

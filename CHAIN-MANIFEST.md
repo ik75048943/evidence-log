@@ -1260,3 +1260,16 @@ The site's four MP4s exceeded GitHub's 25 MB web-upload limit; web copies were m
 
 **CHAIN HEAD (L666, current): `efefa724d8fb2bbf34d423d18d368a9adcf8a36ecb2d4d0817678eebd1514c3a`** — supersedes the L660 head for the package as extended December 15, 2026 (Web-Video Copies); the L660 head remains the correct head for links 1–660 standing alone, and every prior head remains correct for its own span.
 
+
+## Extension — December 15, 2026 (Strike Package, links 667–670, append-only)
+
+A new page, `site-v2/strike.html` — **STRIKE PACKAGE — Where the Record Stands**: the register counted in the open (119 tickets on the register, T57–T175, next free T176 · 85 ticketed sends on Dec 15, 2026 · substantive replies 0 · refusals cataloged 38 with the grade split · public support routes open without identity 0 of 8), the wave table (sixteen waves, ticket ranges, targets, outcomes), and a DAILY TOTALS table (Dec 13: 4 · Dec 14: 4 · Dec 15: 85 · running 93) with a LAST UPDATED stamp and the line "Updated at least once every 24 hours." Three pages were edited after the L666 staging to carry the Strike Package nav link (`site-v2/companies-visual.html`, `site-v2/index.html`, `site-v2/support.html` — bottom bar on each; index.html also gains the Strike Package button in its Start-here stack and its headline chain counter updated 666 → 670) and are re-chained here in their edited form; their earlier entries stand as the record of the prior versions. Order: the new page first, then the edited pages in path order. Before extension, L666 was recomputed from the recorded L665 link + the recorded L666 file hash and matched the published head exactly, so the extension stands on a verified head.
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 667 | `site-v2/strike.html` | `418ee66a89090fd1d2ca55c8af44c097c6106f19c01287d499571e8be2f6a31d` | `c2f0f511bdd160f9b3b36aa9d8bd79c37b5b62cc24f1b0babc1001b8e6eb28d8` |
+| 668 | `site-v2/companies-visual.html` | `b16963fe823d8f59079a419a98c73c421ac810571dd9a1bf7b698e07ab220c0f` | `3523d8f9d7d582237de96cbf6b5116975d442857d835ffa34d686758d71200bf` |
+| 669 | `site-v2/index.html` | `1d28d1690fdfad07c1cad4933d1258727c97c43d6374ada98bbe27cb54e4d9f5` | `008b90f3a35c6a65922a63505656bad45e31c5e2562d2cfe31758b2edef3dae3` |
+| 670 | `site-v2/support.html` | `a42e0fc59362e98d72a929965c7184895872bbb39f4d8824c0354f9852dcc8fe` | `7b502696691f287dc2f32d5be8ba3bd511a44da0d11942db7e103ab18a21fc67` |
+
+**CHAIN HEAD (L670, current): `7b502696691f287dc2f32d5be8ba3bd511a44da0d11942db7e103ab18a21fc67`** — supersedes the L666 head for the package as extended December 15, 2026 (Strike Package); the L666 head remains the correct head for links 1–666 standing alone, and every prior head remains correct for its own span.
