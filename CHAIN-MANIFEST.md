@@ -1241,3 +1241,22 @@ What this addendum carries:
 
 **PENDING CHAIN HEAD (L573, effective on push): `9c9ab4d5bae6528495948cbc87f381c9cfcfbc6cdb80c7dc4c853342ec9b1b1a`** — when the push carrying the Documents batch (as finalized), the Readability pass, the Wall of Refusals, and this upgrade executes, this head supersedes the L476 head for the package as extended; until then L476 governs as the published head, and every prior head remains the correct head of its own preserved section.
 
+## Extension — December 15, 2026 (Visual + App Layer, links 574–660 — tabled in the addendum)
+
+Links 574–660 (the Visual + App Layer extension: site.css · sitemap.xml · the eight new PWA/support files · the remaining top-level pages · the 60 network pages · index.html last) are tabled in full in the CHAIN-MANIFEST addendum at the package root (`evidence-log-send-2026-12-13/CHAIN-MANIFEST.md`), with paths relative to `site-v2/`. **Head at L660: `5028daff8c4e5fab568a3d8607e91981c4fa6e9153e75e99ba5e08dfc9b8c00b`** — computed from the L573 head above by the same formula; verified by independent recomputation. The L573 head remains the correct head for links 1–573 standing alone.
+
+## Extension — December 15, 2026 (Web-Video Copies, links 661–666, append-only)
+
+The site's four MP4s exceeded GitHub's 25 MB web-upload limit; web copies were made under `site-v2/media-web/` (H.264 + AAC, 332×720, +faststart, all under 24 MB) and the originals in `site-v2/media/` stand sealed and untouched. `site-v2/index.html` (session players repointed to `media-web/`; headline chain counter updated 660 → 666) and `site-v2/record.html` (all four players repointed; captions corrected — "Web copy shown — original sealed in the record", original hash kept printed) were edited after the L660 staging and are re-chained here in their edited form; their earlier entries stand as the record of the prior versions. The chain continues from the L660 head without alteration to any prior link. Before extension, the L574–L660 segment was recomputed from the L573 head over the recorded file hashes and matched the L660 head exactly (L660 itself recomputed from L659 + its recorded file hash), so the extension stands on a verified head.
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 661 | `site-v2/index.html` | `ee27f06d3f45d73854e96985957d03274b8acbf4b2b62541cebb222d710b4c5c` | `d697fa2ebf2144d45b2a9a4ac5a9fbd1f5b800c84317a9b5059090cceaa58d6d` |
+| 662 | `site-v2/record.html` | `822a7bf3d10997482404d3f81934a0503ce869a19c7e819fe9cb971268ee2c06` | `390b70bc01b0ef5e90533dab41ebdcf4b74f43cdb4ce80e2845bc4f8be6c9ac4` |
+| 663 | `site-v2/media-web/session-1-refusal-chain.mp4` | `a2cade544778a27240a78b5a54e2531d8380611865edd52fd9edbfb4f92930f6` | `c1443a1228f2dd02782962f5702950aac82644f6e9cf6fad41ae54e8a7179ebc` |
+| 664 | `site-v2/media-web/session-2-management-loop.mp4` | `8eadd8fddbbbdd0b9a7d9c42da1a1ee8fcde19f82b58daaa3cd75d0fdabef5ef` | `854e69c138d7af3dea2822d9f092345f1ee677396ea0648476ea6c7609f15526` |
+| 665 | `site-v2/media-web/exhibit-3-x-profile-scroll.mp4` | `1fdfb1301011cc356c32dd6046ad22526544dd39b3d62c2089705eee65c52f14` | `1063a5753d5b1ab6d9f540d4ed2140876f1feca4b096118b980b766128cb63f2` |
+| 666 | `site-v2/media-web/exhibit-4-scrollbearer8-zenodo.mp4` | `39dcd047bdc0e714fe5cc532aa4581a9c00cb93a14b7c90d2ca936e13fdc0f29` | `efefa724d8fb2bbf34d423d18d368a9adcf8a36ecb2d4d0817678eebd1514c3a` |
+
+**CHAIN HEAD (L666, current): `efefa724d8fb2bbf34d423d18d368a9adcf8a36ecb2d4d0817678eebd1514c3a`** — supersedes the L660 head for the package as extended December 15, 2026 (Web-Video Copies); the L660 head remains the correct head for links 1–660 standing alone, and every prior head remains correct for its own span.
+
