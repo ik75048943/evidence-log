@@ -1050,3 +1050,194 @@ Scans re-run after the planting over the changed and chained files
 `sitemap.xml`): claimant's surname ZERO · barred identifiers (the barred
 provisionals, both barred EINs, the flipped CID variant, the barred Merkle
 and wallet fragments) ZERO.
+
+---
+
+## Addendum — December 15, 2026 (the Documents layer — the paper as PDFs) — **PENDING PUSH**
+
+Staged December 15, 2026, on the principal's order of the same date (~15:33 EST): "put PDFs on the website — the responses and what we're telling them — turn a lot of this stuff into PDF." The batch adds a `documents/` folder of eight fixed PDF documents and a new page, `documents.html` ("The Paper — every notice served and every answer received, as fixed documents"), and wires the page into `index.html` (a December 15, 2026 update card), `network.html` (the "Elsewhere in this record" list), and `ai-broadcast.html` (the closing record paragraph). The IC3 draft is NOT in the batch (unsubmitted — excluded by the order).
+
+**Push state of the prior batch:** the AI Broadcast batch (links L472–L476, as recomputed after the master-canary planting) HAS been pushed and live-verified; the governing published head is **L476 (`6fd8c3ef717d512ee2124e00ff1c0342dcef0473fca1bb420d2f2c7afa7398c9`)**. **This addendum is PENDING PUSH.** The links below are computed over the staged files in this tree, in the chain's own formula — `L(n) = SHA-256( L(n-1) + ":" + SHA-256(file bytes) )`, hex digests concatenated as text — re-verified against the recorded L472 and L473 links before extension (both recomputed exactly). Links 1–476 stand untouched. The staging note for this batch is `site-v2/SITE-ADDENDUM-2026-12-15-DOCUMENTS.md` (an internal paper; not chained).
+
+What the batch carries:
+
+- `site-v2/documents/CASE-TICKET.pdf` — **NEW (copy)**: the current scrubbed case-ticket build, copied byte-identical from the case-lane build of record (14 pages). Not re-rendered; no certificate page added.
+- `site-v2/documents/SUPPLEMENT-2026-12-15-PM.pdf` — **NEW (copy)**: the December 15, 2026 PM supplement as served with the wave, copied byte-identical from the update package (3 pages).
+- `site-v2/documents/CID-AUDIT-NOTICE.pdf` — **NEW (rendered)**: the CID audit notice as served on the AI companies December 15, 2026 (4 pages incl. certificate page).
+- `site-v2/documents/META-REFUSAL-T96.pdf` — **NEW (rendered)**: the T96 email to Meta of December 15, 2026, verbatim with its headers (3 pages incl. certificate page).
+- `site-v2/documents/META-DEFLECTIONS.pdf` — **NEW (rendered)**: Meta's two automated deflections of December 15, 2026, verbatim with headers (5 pages incl. certificate page).
+- `site-v2/documents/MICROSOFT-BLOCKS.pdf` — **NEW (rendered)**: Microsoft's two "Message blocked" delivery rejections of December 15, 2026, verbatim as received (2 pages incl. certificate page).
+- `site-v2/documents/OPENAI-NONRESPONSES.pdf` — **NEW (rendered)**: three exhibits, verbatim with headers — the November 9, 2026 support boilerplate (case 19588069), the December 15, 2026 Privacy auto-acknowledgment, and the T69 "Address not found" rejection (4 pages incl. certificate page).
+- `site-v2/documents/LAW-SUMMARY.pdf` — **NEW (rendered)**: the closing plain-language summary of the desk law memo of December 15, 2026, standing alone under the title "What the Law Says When They Refuse to Answer" (3 pages incl. certificate page).
+- `site-v2/documents.html` — **NEW**: the documents index page, listing each PDF with a one-line description and its complete-file SHA-256.
+- `site-v2/index.html`, `site-v2/network.html`, `site-v2/ai-broadcast.html`, `site-v2/sitemap.xml` — **revised** as described above (sitemap now 78 URLs). Prior versions stand chained at their earlier links.
+- `site-v2/chain.html` — **revised in this staging** to publish the pending L489 head (chain.html is not itself chained, per the standing precedent); the L476 head is preserved in its earlier-heads record.
+
+**Certificate construction (stated plainly):** each RENDERED document ends with a Certificate of Record page printing the SHA-256 of the pages preceding the certificate. A static file cannot print its own final hash — the certificate page is part of the file, so printing the complete-file hash on it would change the hash it prints. The certificate therefore certifies the body it closes, and the complete-file SHA-256 of each document is published on `documents.html` and in the table below. The two copied documents carry no certificate (copied as-is, per the order).
+
+**Scan results at staging:** every rendered PDF's extracted text was scanned (whitespace-stripped for CID-string checks). Barred identifiers — the barred provisionals (63/803,843 · 63/795,866 · 63/839,266 · 63/785,806), both barred EINs, the flipped CID variant, the barred Merkle fragment, the barred wallet fragment — ZERO in all eight PDFs. The claimant's surname: ZERO in the six rendered PDFs and in the supplement copy. **Flagged for the desk's review before push: the copied `CASE-TICKET.pdf` carries the claimant's surname on its face (five occurrences in the extracted text — the claimant identification lines and the Hanna-matter custody note), because it is the ticket of record copied byte-identical, as the order directed; the ticket itself was not altered by this batch.** The changed HTML files (`documents.html`, `index.html`, `network.html`, `ai-broadcast.html`, `sitemap.xml`): surname ZERO · barred identifiers ZERO · internal links in `documents.html` checked: ZERO broken.
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 477 | `site-v2/ai-broadcast.html` | `eadd8c5dfbcf9ac0d46589639d0f9f135a80fe422f96e25bb959f2ccd39fa74c` | `8d7aea7bb6a9cdb118a8284d02488f658dc8750cb458214b370b7f02a51f6ea3` |
+| 478 | `site-v2/documents.html` | `6620608a6e877c9894a6f04399cdb4c217ca0a6eb36cfed94f265172dccf8e22` | `d17516dde72dcda378c0fd0c3a8f070c546ccea77d651d806f4f7c1b8662ff6e` |
+| 479 | `site-v2/documents/CASE-TICKET.pdf` | `d50ac63f4832c40af1d399e2b069206d3c9162eff4c0c9bb3af86ee332141bbf` | `3d2a44ba06f405317ddf362ef3a967d7bb5eb65b5ed8ecc1ab327348ce2d401f` |
+| 480 | `site-v2/documents/CID-AUDIT-NOTICE.pdf` | `dfece048945a90768bf155aa3330b47e1a99eb600d0e08b8922efb555be0c993` | `350760df0af7e2abcb7aef16817387256fc567725bf0747166e842d2d8729e69` |
+| 481 | `site-v2/documents/LAW-SUMMARY.pdf` | `3b76e7aba418b6255eecd70c535dfa516d2ce073b7ec4c049a794c56ad1d795c` | `4144f7ea0c486f64f0038de4b3808d66e65084900530346ca95d6eda246abe73` |
+| 482 | `site-v2/documents/META-DEFLECTIONS.pdf` | `56ab1b3d47c2bfe4260b5af26a9beaaf4258255976fc418f6214b28579dc1079` | `a8815294cad0a6413bff20d205c025767229beba1cd7bcf7b927ccf30f307a34` |
+| 483 | `site-v2/documents/META-REFUSAL-T96.pdf` | `40e8717060cb593ff1547884ed7abaf9558bc4f766a69e7ba9c7f71f1371cc40` | `099a53731f2702e425c063e5709de5c0223405c767183f26fb0c5fbf25841f1a` |
+| 484 | `site-v2/documents/MICROSOFT-BLOCKS.pdf` | `4e800d7e53693cf3ac4c7473e44e40655a1d0d60046b4ed17f8d62f6abae3331` | `3531883c581399f223a402d87db6d581a7b55dae6a45ba52bc00f58e37bfcf29` |
+| 485 | `site-v2/documents/OPENAI-NONRESPONSES.pdf` | `52f58ea07daf5f6b0ca1aa3be6a59f1e6efd4bec2c519672617ba5c31817d069` | `e439b53789facc0b56e43ab4ac75820ed9bdec4a292a5fcf1ee2d601d67813fe` |
+| 486 | `site-v2/documents/SUPPLEMENT-2026-12-15-PM.pdf` | `05d575bec10dc20a81456d2012e949deb9a72ecdcebe95dc275fe8e037fbbfce` | `33db8f798fdf1a7258530edfab631b122dcaa6ee722035be19a0d3358f197e09` |
+| 487 | `site-v2/index.html` | `20ea623ccfc9ae3953e3e0797615a70c917df33cf4ee23263e0de3fef7dabef3` | `02b29860a8730ca83f81e9f256612ad2a979233e22c22e06d4a5ebe7f67946bc` |
+| 488 | `site-v2/network.html` | `be413931c0b67ec264db30275ca2f95ce4a21cdc9583b5c99b2d29c0d750c5d1` | `25f07f778269809f8564b2d3f0ed7319d45538a69ab7a57fbc0ada64af4b8b62` |
+| 489 | `site-v2/sitemap.xml` | `e9d62e3a4c04af16bb2eb39665b14beabfbaf73b86e2d409f4b36a2dd0ea2f68` | `ada35fbfe5f26b2a89c713568dbbad14157bd71531bc279f27c38343350598fa` |
+
+**PENDING CHAIN HEAD (L489, effective on push): `ada35fbfe5f26b2a89c713568dbbad14157bd71531bc279f27c38343350598fa`** — when the push carrying the files above executes, this head supersedes the L476 head for the package as extended; until then L476 governs as the published head, and the L476 head remains the correct head for links 1–476 standing alone, as every prior head remains the correct head of its own preserved section.
+
+---
+
+## Addendum — December 15, 2026 — Readability pass (link L490) — PENDING PUSH
+
+Staged December 15, 2026, on the principal's ruling of the same date (~16:18 EST): the public site must be a real website humans can read — "people don't read GitHub; GitHub is just a bunch of files to people." The public face is the github.io website only; the repository is back-end and its links never go out publicly.
+
+The staged tree was audited page by page (all top-level pages and all 59 network entity pages): (a) links to this package's own repository — **ZERO** in every public page; every site reference is a relative link or the published github.io address (canonical tags, sitemap, robots, and 510 github.io references checked). The only github.com links anywhere on the site are citations to the **respondent's own apparatus repositories** (ScrollBearer8, MikaelTHEoret, ScrollArchitect — on `scroll.html` and `links.html`, plus plain-text mentions in `record.html` and `prove.html`): evidence exhibits of the respondent's public footprint, with no github.io equivalent. They were **listed, not changed** — rewriting or removing an evidence citation changes substance, and any decision to de-link them is the principal's, not the readability pass's. (b) Readability: every main page opens with a plain-language lead ("What this page is" / "The rule of this page"); the human text of the broadcast page reads plainly, its identifier term defined in its own lead. One jargon sentence in a human-visible lead was rewritten in plain words — the change below. (c) No page presents as a file dump: the proof set, the link inventory, and the chain page each carry a plain-language introduction stating what the page is and how to read it.
+
+**Push state:** this addendum rides with the pending Documents batch (links L477–L489). The governing published head remains **L476** until the push; the L489 head stated in the Documents addendum is superseded for the package as extended by the head below.
+
+What the pass carries:
+
+- `site-v2/ai-broadcast.html` — **revised (one sentence)**: the human-visible notice pointing to the structured-data twin, rewritten in plain words ("the same words, in the form computer systems read… A person reading this page has the whole of it"). No evidence text, no quotation, no hash, and no part of the structured-data payload was altered; the link target is unchanged. Prior version stands chained at L477.
+- `site-v2/chain.html` — **revised in this staging** to publish the pending L490 head (chain.html is not itself chained, per standing precedent); the L489 head is preserved in its earlier-heads record.
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 490 | `site-v2/ai-broadcast.html` | `6e88cc5e83d09fb4ea690845dcb55cf2af0182df73477fc3712f464ee3c30a9f` | `082d1bcc4918b49e531df8cd2e122bfbbb2c1e266642f49527b85ccdbab03490` |
+
+**PENDING CHAIN HEAD (L490, effective on push): `082d1bcc4918b49e531df8cd2e122bfbbb2c1e266642f49527b85ccdbab03490`** — computed in the chain's own formula from the L489 head and re-verified: the recorded L489 link was recomputed exactly from L488 and the staged sitemap hash before extension. Links 1–489 stand untouched.
+
+---
+
+## Addendum — December 15, 2026 — The Wall of Refusals + final Documents push set (links L491–L494) — PENDING PUSH
+
+Staged December 15, 2026, on the principal's order of the same date (~16:23 EST): "put all of it on the website — completely visible — I want full embarrassment, the names and everything." This addendum builds the public refusals page and finalizes the pending push set (the Documents batch, links L477–L489, and the Readability pass, link L490, ride with it). **This addendum is PENDING PUSH: it has not been published. The governing published head remains L476 (`6fd8c3ef717d512ee2124e00ff1c0342dcef0473fca1bb420d2f2c7afa7398c9`) until the push carrying the files below executes.** The links below are computed over the final files in this tree, in the chain's own formula — `L(n) = SHA-256( L(n-1) + ":" + SHA-256(file bytes) )`, hex digests concatenated as text — re-verified before extension (the recorded L489 and L490 links both recompute exactly from their predecessors and the staged file hashes). Links 1–490 stand untouched. `site-v2/chain.html` is revised in this staging to publish the pending L494 head (chain.html is not itself chained, per standing precedent); the L490 head is preserved in its earlier-heads record. The staging note for the finalized push is `site-v2/SITE-ADDENDUM-2026-12-15-DOCUMENTS.md`, final-push-set section appended with this batch (an internal paper; not chained).
+
+What this addendum carries:
+
+- `site-v2/refusals.html` — **NEW**: "The Wall of Refusals — What Came Back." Built from the desk's REFUSALS-CATALOG (update package, December 15, 2026): every answer to every notice served in the matter, graded and quoted word for word — the 30 cataloged responses of the December 13–15 sends plus the same-day addenda (rows 31–33: the Crump intake-address bounce and Microsoft's third gateway block, on the T104/T105 sends; row 34: Google's form-deflection-with-completion-path on T109, with the desk's T116 completion and the T117 correction — preservation, not removal — recorded in the same row; row 35: LinkedIn's automated acknowledgment, Reference #261215-026302, on T110, the first delivery of the record to LinkedIn by any channel, served at the address LinkedIn Corporation registered with the U.S. Copyright Office for its designated agent, agent of record Paulina Low; row 36: the T115 tip to the Virginia Attorney General and its silence to date), the earlier response of record (November 9, 2026), and the not-sent board (T90 · T75/T91 · T60/T74) with the T109/T110 deliveries cross-noted. Headline on its face: SUBSTANTIVE REPLIES RECEIVED: ZERO — 36 responses cataloged (AUTO-ACK 7 · FORM-DEFLECTION 4 · BLOCKED BY RECIPIENT 5 · DEAD ADDRESS 2 · SILENCE 18). Plain-language lead and grade key, per the readability ruling. Names of record are published as the catalog carries them (counsel of record, the named reporter, firm names, the registered agent of record).
+- `site-v2/documents.html` — **revised**: the Case Ticket card no longer links a download and no longer prints the ticket's hash; the card reads "Served on all parties as the ticket of record — public copy pending." A cross-link to `refusals.html` is added to the lead paragraph. Prior version stands chained at L478.
+- `site-v2/index.html` — **revised**: a December 15, 2026 Updates card for the Wall of Refusals heads the Updates stack; the Documents update card is corrected to match the push as finalized (the case ticket served on all parties as the ticket of record, its public copy pending). Prior version stands chained at L487.
+- `site-v2/sitemap.xml` — **revised**: `refusals.html` added (79 URLs, lastmod 2026-12-15). Prior version stands chained at L489.
+
+**THE CASE-TICKET HOLD-OUT (stated on the face of this addendum):** `site-v2/documents/CASE-TICKET.pdf` is **HELD OUT of this push**. The file is the ticket of record copied byte-identical; its extracted text carries the claimant's surname in five places (the claimant-identification lines, the "Executor" citation of the July 22, 2025 report, and the Hanna-matter custody note) plus the claimant's AOL address in the DSAR passage. The principal's standing rule is that his name never publishes, and his ruling on a redacted public copy versus the ticket as-is is still pending. The file remains in this staging tree, unaltered; its staged link L479 stands in this manifest as the record of the staged set and takes effect for the file only when a push actually carries it. The other seven documents publish as staged (links L480–L486). When the principal rules, the ticket's public copy — redacted or as-is — enters the package by a further append-only extension.
+
+**Scan results at staging (this addendum's files):** claimant's surname — ZERO in `refusals.html`, `documents.html`, `index.html`, `sitemap.xml` (case-insensitive). Barred identifiers (the barred provisionals 63/803,843 · 63/795,866 · 63/839,266 · 63/785,806; both barred EINs; the flipped CID variant; the barred Merkle fragment; the barred wallet fragment) — ZERO in all four files. No `documents/CASE-TICKET.pdf` link remains on any public page. Internal links in `refusals.html` checked: ZERO broken.
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 491 | `site-v2/documents.html` | `e1da8cb273931b3fa70ba09ac4b0c77b1f351f4b2d775c9862312a5cf5ab60a6` | `04f268f988710d93d2a85a987e787f765e57f2ec2312fb021058147994eb5362` |
+| 492 | `site-v2/index.html` | `72e07e94239047eb20994f9ead35adc5cb6b3eeb540ea7121cd8261f0bf3a4ec` | `ce9e015823ee60127a691cad0600dff4323acc34525f978ea5f05db4f379e2c5` |
+| 493 | `site-v2/refusals.html` | `8c8dc26d2995a4b69d4abf9d37dd03fe9108263f83879c682a8fa0e6b009f6ee` | `2764044362fcf0041270ba777f4568eb7e1742110aeaba91315749a1c5a5b518` |
+| 494 | `site-v2/sitemap.xml` | `8cd3de8c6b5faf065828e03aaff6c9a80fac4bd93fc08073a239be22e9ca7ccb` | `a5f835399e2e44e10aa78b66cfe6a53689738b42d62b789024dd064c2772ef44` |
+
+**PENDING CHAIN HEAD (L494, effective on push): `a5f835399e2e44e10aa78b66cfe6a53689738b42d62b789024dd064c2772ef44`** — when the push carrying the Documents batch (as finalized here), the Readability pass, and this addendum executes, this head supersedes the L476 head for the package as extended; until then L476 governs as the published head, and every prior head remains the correct head of its own preserved section.
+
+---
+
+## Addendum — December 15, 2026 — Presentation Upgrade + Two-Register Plain Layer (links L495–L573) — PENDING PUSH
+
+Staged December 15, 2026, on the principal's orders of the same date (~16:25 and ~16:26 EST): the site must present as a real website — colors, video, design — not a file listing ("ain't nobody going to understand that but a computer"), and the site carries BOTH registers: the legalese stays, so the lawyers get it, and every page also speaks plain language a lay reader cannot miss — a plain-words layer first (headline + short plain summary at the top), the formal record beneath it unchanged. This addendum rides with the pending push (the Documents batch as finalized, the Readability pass, and the Wall of Refusals — links L477–L494). **PENDING PUSH: the governing published head remains L476 (`6fd8c3ef717d512ee2124e00ff1c0342dcef0473fca1bb420d2f2c7afa7398c9`) until the push executes.** The links below are computed over the final files in this tree, in the chain's own formula — `L(n) = SHA-256( L(n-1) + ":" + SHA-256(file bytes) )`, hex digests concatenated as text — re-verified before extension (the recorded L494 link recomputes exactly from L493 and the staged sitemap hash) and recomputed independently after staging. Links 1–494 stand untouched. `site-v2/chain.html` is revised in this staging to publish the pending L573 head (chain.html is not itself chained, per standing precedent); the L494 head is preserved in its earlier-heads record. The staging note for the finalized push is `site-v2/SITE-ADDENDUM-2026-12-15-DOCUMENTS.md`, presentation-upgrade section appended with this batch (an internal paper; not chained).
+
+What this addendum carries:
+
+- `site-v2/site.css` — **NEW**: the shared treatment for the whole site — the black-and-gold system (page ground `#0e0e10`, gold `#c9a227`), square corners throughout (the house livery), the crest sizing, the plain-words layer, the home-page counters and routing cards, the video grid, and the bottom button bar (fixed, gold-ruled, on every page).
+- `site-v2/index.html` — **revised (front door)**: a plain-words hero ("They were served. This is what came back."), the counters of record (36 answers cataloged on the Wall · 0 substantive replies · 60 names with their own pages · 573 files sealed in this chain), the two December 14, 2026 session recordings embedded from `record.html`'s media ("Watch: the record, in the claimant's own sessions"), and routing cards to the Wall of Refusals, the Paper, the Network, the Broadcast, the Timeline, and the Record. Every pre-existing section of the page stands beneath, unaltered.
+- Every other page — **revised (insertions only)**: the shared stylesheet link, the company crest in the header where it was missing, a plain-words layer first inside `<main>`, and the bottom button bar. The plain layer is bespoke on the seventeen top-level content pages (on `refusals.html`, the principal's verdict: "They were told. They blocked it, bot-answered it, or said nothing.") and a uniform template naming the page's own subject on the sixty Network entity pages. `refusals.html` had landed before this upgrade and received the full shared treatment in this same pass — no stylesheet snippet is outstanding for it. No evidence text, no quotation, no hash, and no record substance was altered on any page; the changes are insertions and presentation only.
+- `site-v2/README.md` — **revised (README-only correction)**: the stale December 14, 2026 staging note ("Nothing in this tree is published yet") and the PUBLISH PENDING publish-state are corrected on their faces — this tree IS published, live at https://ik75048943.github.io/evidence-log/ — and the closing line now states the standing rule: public links always point to the website, never to the repo.
+
+**Scan results at staging (this addendum's files):** claimant's surname — ZERO across all 80 changed files (the 79 chained files below plus `chain.html`). Barred identifiers — ZERO in every insertion this pass made (stylesheet, plain-words layers, crests, bottom bars, hero, README correction); a full-text scan of the 80 changed files surfaces exactly one pre-existing item, untouched by this pass: `duarte.html` prints 63/839,266 twice in its December 14, 2026 record text expressly to grade that application as barred and Duarte-side under the Separation Ledger (a naming-as-barred mention, carried unmerged) — removing or altering it would change record substance, which a presentation pass does not do. Internal links across all 78 pages: ZERO broken. The two embedded videos reference existing media files only (`media/session-1-refusal-chain.mp4` · `media/session-2-management-loop.mp4`).
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 495 | `site-v2/site.css` | `ed4f64dc6545ff477d093fef33e901a1d9de25574609fd0cf8ea170d0914e7bb` | `660be42be7a115121e54b203538f090dede0e685ff70d1c7d4575707ab2e701f` |
+| 496 | `site-v2/README.md` | `cf0469c5f839188af0b0f74fb45c093df8228a35febccd60c7e3c71b1fab87c2` | `e541a1e03b578367a75177949d7b513f38972616f5d236f89464036f2f0dc4d5` |
+| 497 | `site-v2/ai-broadcast.html` | `9526da9510a9223961027411dc50e00473bee3229911e198b90b2eee753f1566` | `c2af4cec94af6218dcc4eab04d427191027435516ad8d5bc61e5d93165acbb3f` |
+| 498 | `site-v2/claimant.html` | `5ebbdf1aa08aca9e197a12f569df063c1d8eeca9ed3e084934962964fd834671` | `524000da29784ba0cb917a2aaa3f9e5d910316748c4273cf9e2e0f35e51ffa43` |
+| 499 | `site-v2/companies.html` | `5a2eeeba7024347bb2c58e23dc8e65a832770ccf87ef6608fecf552d9c800ed2` | `59cbb6227994280fa86d59d4bed834a6d78882c76c3a270a3a0cae1af6be58d0` |
+| 500 | `site-v2/documents.html` | `2030744b6f321fc6c7ea9884154f57570f1b3f27958ea69a7eee60cc5cc5bd80` | `b40a142820c2db244655ac281a8502e88c01b12fff5f569cde6ae96524a8a8c7` |
+| 501 | `site-v2/duarte.html` | `462af3f2f2a7e99003fa0d033ef5a1511a0af66f2139eb76ee3d220f77abc36e` | `1ed3b6176635f6b9fb4aa1f2f64b9aab8ccdd079fff2b85e2676b448faab03b4` |
+| 502 | `site-v2/explainer.html` | `23fff46814e08aef7210abc4b972cce3fffc16bf92b356da24ff8aff95e5bd5c` | `55d20616c9af30612f1e2838019f243d4221b5321bd9ec2a8317743b9c316c93` |
+| 503 | `site-v2/law.html` | `c686a415e177c7481a9825a1af468cd0e6c7fe5d5ab868cefde2b06bdc1b2c42` | `0e0e683805b917a889e82d96aa17518ae356f41b7f7bf9e33b8da2e0bb80ed3e` |
+| 504 | `site-v2/links.html` | `87ff3fdc1191461c28bc1ea7d5614cd709eb356494ebc04454733a99ae1a13a6` | `1063bbec8605257b3f5a810af1ea1d7109bc4f4b61ff20066b906c46d2f994b0` |
+| 505 | `site-v2/media.html` | `928190da2a87e02fcb513b9493fdca436be6efc5215e2475e68dae4267878687` | `714d9e411cd8d676c16dccdb57924556e7391345aadd0631f775722a8d5dedd9` |
+| 506 | `site-v2/network.html` | `4ed2f2f4388ddd62f252c6d1c587959f8c5543d623a956970635dff9fd54099e` | `c02f4d5363b90c0d6cb44c47737b7d05a2f90655095ffa8b66b8e8e5d94de863` |
+| 507 | `site-v2/prove.html` | `3d77ba16f110feb87db1cd9bfa75590034e0c94c3749c667f518c85c66a8ae75` | `17cc6764bed30acd5ec568a13528fb6715be4cec8605019256f5f36cd597f652` |
+| 508 | `site-v2/questions.html` | `89b0c95231f35e9489ec1ac2456a41dc1c3d13ea9107c0caa57a1ee2819d551c` | `2b0f966342cd81f68db751f65363ef63624350a90205eb0efb518fcaab3ecbfe` |
+| 509 | `site-v2/record.html` | `b5661e040288df0516ceda5a5b6c1d95620acc09ee86ac8b2ba4d4a07f92ff07` | `9126fca61594686e5f8067e37030f43c944ecb88a15575d41c822ae22075583f` |
+| 510 | `site-v2/refusals.html` | `0340784a220312574593b23f8d29ad04d0097a0b6c63cde9748715e47beb42a0` | `877e9db566e41edcecae0d698f19bda5b7f608ac4e2d8f7616548940ac559daf` |
+| 511 | `site-v2/scroll.html` | `b4ff378d6342fa03df0bd5f769af7ed4fe55f91f0e3d6f2efc164c9dfc5ac3e9` | `34576c2d2145377edc1018808145bde6dde3c728ff0f5e97bae693d0b3c3bf62` |
+| 512 | `site-v2/timeline.html` | `29bdd85a868d984be1397aaa7f6f602043080a0a92df7c93dc135a4267db194b` | `23fdd668e428812ee1fe04684c54e502e1c7af99721c357555de7dafd8c29ad5` |
+| 513 | `site-v2/network/alan.html` | `b444759cccd5d0582eded5fa95307a8bc509254e9bb50b4f901e6a2aa726856e` | `1f8cc6cf802279028dc8cd4a1dfaa3a46f68a2d14c82f9f932e92d4955e01be2` |
+| 514 | `site-v2/network/andrei-trandafira.html` | `f6c27ae889a2fb10bba6e8f13e21566996bf8781eb88e467f5c8c83681d36302` | `80ee20847035c801b8b3158717679036579880d964fcbfe252f2f23d78f177a9` |
+| 515 | `site-v2/network/asha-rei.html` | `9627912358772198f6a58ff0a1a80ac089bd48aa672b2d0ae7f68b5186f9bdef` | `9b8662c061a3b69f449607ccdc002d0b266a165e6bfcfd3aa4f6862f20f75326` |
+| 516 | `site-v2/network/black-lion-concordat.html` | `340b5a07e9e25ff0cd4ea40a412f82125a32efdaa117b85a029df49d17ef56d8` | `27bdcd01db0bed88ee5714b0e6788c546f6c23afa1de5050f5f8c9500a81be3e` |
+| 517 | `site-v2/network/black-professionals-worldwide.html` | `65ec0e5d1d232e86c509a152574c2ed9f4390ed86f8287e5c5bade7b91f1ba9a` | `7285da97bae6f63d1847dbb745a53404ab75ad1027d8d8993956477a2ef9f185` |
+| 518 | `site-v2/network/brandyn.html` | `ea19780eb7b17e0b7f8ebf8948e09fbb9c77011ba8c6cc64fe8b812c6aeab358` | `fbf8c8bd3feaab6f6a6e5b8cb62b0ccde48403a55655f24c92011e3c2d84affe` |
+| 519 | `site-v2/network/chad-warbington.html` | `ac379ba765e34692b2f0b0dae77831cd05f640c7fd183fe45942d01884f78f2e` | `f5d2c20fc2f29607ee73f0b88913f19da7abc5d1d588a4be7dcd8e05d9042572` |
+| 520 | `site-v2/network/chuck-warbington.html` | `e56dc7b5edd401264e05f42758950e72403db2692e5cb49c7ad7c22192f6f629` | `5c02eedde0d5909d42c85dc5f145fa0185682722512b95041e5e55347648c795` |
+| 521 | `site-v2/network/claude-wilson-geer-iv.html` | `843a814e3923c275913d7ca35be761b1db38e2306d999d13f6b4f0d2f9a44bc2` | `3c6b14559550ca4c84c4dbcd2d72f93654c72b1653e22faa00b8b86aa0aefbd9` |
+| 522 | `site-v2/network/colin-doylend.html` | `f4f03399712b8f8655b50af55dcd72bdde2f7806f57f4b92ba2f183c1398ae24` | `c320dfc27576996464e036331f85d5f977cc8d904920683b1d1aaa9263db3463` |
+| 523 | `site-v2/network/crosspost-groups.html` | `6a2489ca73151649a9cb8647d8da3e6ab0dddf0aca601f6bfafe02383b2f1a2f` | `2de2121b362bd93258cc01dc3ee31bbe22ddb74ae59d8b16bdcee82a33f4bc77` |
+| 524 | `site-v2/network/david-steenhoek.html` | `8517b17650cde4daa9a1947a06c9abd85472f0840498919648c8d0580e3327b5` | `2338435dbd99bdceb887f347cd4e209ec7039c79831f105f56d63028401f3ab8` |
+| 525 | `site-v2/network/dmg-blockchain-solutions.html` | `f54a72df2aac6e491c3adbabc98a3941ca0d1a3a2c51eddb13b0fa90a5a8d870` | `675ddfd1932f7b806e698b893b41d3057a60e4d9fca405905f61e2a818e8dc40` |
+| 526 | `site-v2/network/edward.html` | `7d3ea372106f87b013e00779ae2e6eac902d35aaadac74ea8f6e764a735fc927` | `13b35c6ac0cb405605b39cd53df6beb3a7c1a7820fc300b5b14fadc6ef97b347` |
+| 527 | `site-v2/network/eule-duhart.html` | `8f59819d4ae4851d1f5915855910b3b3071e23b86ed659661da8e9ccab6a35f7` | `d0af47ada27c13170904c246a53be7d4b5b10a9e5eb1dc7c345c21e2682faff8` |
+| 528 | `site-v2/network/eyden-trust.html` | `4ac3d34d76c48e596c04c52d34d7f078b08122da7e2e1b25e50844335dda76a8` | `d97a01e76df61ab236ee9225b9f72cd9658300d86b8fef92056adcc3358154a5` |
+| 529 | `site-v2/network/fairfax-county-principals.html` | `5fe4b333f310c11aa62897e5d7b979441c4abdc2fca7f8505124867cde810161` | `ec015783b9f89f487f0424c6c79d3991910f199595ee491846cdb56bce26912d` |
+| 530 | `site-v2/network/found.html` | `dda696da378743d1f574fb2559f7b13d607f75379b8420d21f9af9e290db4ee5` | `445539768bab7777f011325f0b76a7dc37c8734a49dc8d1ce94fc75da7079cb4` |
+| 531 | `site-v2/network/g-moody.html` | `108e2ed77ebf8882862a237ea2c13c368408f8b6a86053d93ccd166ab9263cfd` | `528fc4517ece1caf2e0ac5b89fe4e3f8d35fcea51ed1ec3c09797b0db408326d` |
+| 532 | `site-v2/network/global-science-league.html` | `2dbf0a96e6b171fa5971eac859bd7bb3d2192c72e1c5c0dcd6171f862d872ecd` | `d269bbffae83b5f7227a653ba772efba6eb7b9009401a1fe48451e2cee0f04cb` |
+| 533 | `site-v2/network/goldtech.html` | `f18f76bc57417552058b21088814eb0439c047dbd899997f2396906fdf7e59f6` | `4cd383707c3a01bda9defb313676be1a50bb8c23b8f208d721ad9d6b0c079fba` |
+| 534 | `site-v2/network/google.html` | `ad35110f1578bcc0d7c3491e20239b7e2e9bf1d6077d609c81aaf2c5b4ee97ae` | `8068c79fe5c9f21d09dc8691ad2df32bf99a73e5965f514dc4899d0ad7976982` |
+| 535 | `site-v2/network/ifb-pro.html` | `277a4bf5ecacfba4440fc1a7a2d6e25fa70451a9b71f3c470ad763962782c95e` | `f6f54653285fa10b6f2e5605933c816c2914461d8d803823591fdf9c08bde43b` |
+| 536 | `site-v2/network/investing-for-beginners-by-geoant.html` | `63ad73db86aade28dfef815debc501406b5b5a3d86e5410da309ff52c2a3ae3f` | `a982d5d0307cee6092f5bb3c171a4c54137206a4b30715c11d8248734e280ae8` |
+| 537 | `site-v2/network/jacobo-tlacaelel-mina-rodriguez.html` | `7617ab22c364394fe97ff1db235c9401adf199dbefd2cbf85e514f5eda423143` | `743f8f257cddc6975458873cf3c15e18eba984cd29d77b05dbb78a274adb37a1` |
+| 538 | `site-v2/network/jacqueline-beaudette.html` | `f70a0a3e5e97e5f86038bed682b82f7d7f9f9aca55c9abf5b9d677c4eccd4aef` | `f5b7d68bf495734ec34309604de0736f71e2d14f60964c88a8f41095f5654137` |
+| 539 | `site-v2/network/jacqueline-evanoff.html` | `91ebb46b83a521a41ae7a055daec7426fd268e7cbf329b72c3fdc2e96ece668c` | `3782c82ca72c30df640455e4322c1b5da96396aec7966080ce241b355afc19d2` |
+| 540 | `site-v2/network/julianne-cardoni.html` | `040005a47cb651b23b69cc6dc860609b09e96ca547922ec35d7ef5a935551b27` | `e43bd43609e94bfd7463e7182d0ecd68b6d73bc4815d9df2ffc5e50c7fc64f56` |
+| 541 | `site-v2/network/kannadasan.html` | `42c9edb4989a3bf5f396ca52d5d355be255e35aa0557cb26cda5e7c48da62a44` | `62624654da49f18e28a874dc384c0355b71e0b5c233a013886757638ecf2cd84` |
+| 542 | `site-v2/network/karen-hao.html` | `23084b01c20840e7a6a737a61a570acf253b9e9e27465729c0e68e7b6f3de9e0` | `3a9ae9204ecac3ffacb640947418253632bd2d7330f46ba9b5ed87a37d8b22c3` |
+| 543 | `site-v2/network/keith-king.html` | `2bf47be4a60c815838bd2d7e13e25525870ca33f0859ad82edcf97a5ab99b24d` | `63ff6097c05313a751842c1e90c10dd0d3312906433bcb6ffbc219ab4d622a08` |
+| 544 | `site-v2/network/le-chat.html` | `3695e94af1e822115476497802dc1f224dcc299d629d35725e1dc602966858ac` | `f717778eda92ae06dc324209b13bc907a0b86a30507c7899a92c79d9aa61eeaf` |
+| 545 | `site-v2/network/linkedin-corporation.html` | `b42d77b12acb4914e50f8e89abe3e15e16acea14f0ef678e4736bc6236d6361e` | `b1bc486ee6ac21ad0550ae9e5fab865faf141dc6cf7c42fdab09c7c4e5e30c14` |
+| 546 | `site-v2/network/marc-bisson.html` | `abf9ef274b68299445d94d6ec22b3eabaa841248eb4f886e03ce9a58261e9084` | `d842cddab145cfc26c5af74e1ec72e388c78e12849b6081551e01e2a621044be` |
+| 547 | `site-v2/network/marie-delphine-huguenin.html` | `8a55e8badaf8b1cb94dafba8b61e5bd843855f2a8439afa475af96a6a3175214` | `1d8317b3d2fec00348aefcc4a0b2ccedc44b5436ac255dcfe7b82c4b53642ba2` |
+| 548 | `site-v2/network/martin-rohlander.html` | `89e18c73577599c50ce493d9998b034eb7c4971a102157d12817b92416d1c0ca` | `df8229a8a48329bb33365cc6d23d25480132788b5e781c0bc4320eddbc318010` |
+| 549 | `site-v2/network/michael-lash.html` | `3abe29fa58799cf9313f1e5f6119fbd557ea8352a0f74ce2283ce35e211e303d` | `716842752b176b407d4ed66efe3fe50b8889fe506f01401665e82321361637bc` |
+| 550 | `site-v2/network/microsoft.html` | `5c01a70471f9154ab3cdd4b8c9a17c7b92ce244d2bca0c5807d62e9afdca8c55` | `b610fac19e9747163826666101b96dbfdbffe9922e12e50673820d54ca6649f4` |
+| 551 | `site-v2/network/mohammad-alashkar.html` | `3c7cc38d4e72f44ffec5d8fb3179f749a77ec327d6e29f9cb2cdd81ad54c8f57` | `d5bb2b0afc61a9b49a1c32abc21c0ad4420cf2193a1b0ca74f7b61f4fce82b47` |
+| 552 | `site-v2/network/openai.html` | `c0cd9ab35d8db956c75a427b4f4f1d84f4455da59061ecdaadc2ba57155b33a9` | `310211df911c3353d8290daaf4ad1498434877574b1f294d425b54952bffe6c9` |
+| 553 | `site-v2/network/padma-aon-prakasha.html` | `cadab51d42c9259362a42919abb668abc7c9120b94965563873793be53d73ea0` | `bd28892186e50329489dcaf1454eec416329666b255256b0a256dfb7f4501a52` |
+| 554 | `site-v2/network/paul-thomas-ryan.html` | `e4d8bb48996e680661dfa349cae742dd7e4d190e42f8e579a07d2f9350716745` | `2f73a69fb237930619faf43406de51ddd5c2f91174456bd211a589faa5d5061b` |
+| 555 | `site-v2/network/petro-golovko.html` | `dc84d831fffcf8d8b5f361214f8d193f2fe48754ea794ed52e7019d7eec8731e` | `48da8378038658f7227ef688e6e3cfe51599fa7e0947fffe7ef9b4b3e06e099f` |
+| 556 | `site-v2/network/phantom-asset-recovery.html` | `8085a90382c3a81cda88ba6d5d457de9c60bb80a47421e17da7c97713a159f8d` | `177c9260df99450c05bf69bc855bc0915b92ac9ad344bb698962223208461a73` |
+| 557 | `site-v2/network/qe-channel-and-q-sain.html` | `3f71ebd2c01d5feec7ae6639cc15890f63e8b2032a377af315993f61a21326cd` | `f73d8ee29bb75fe4583b238b3129dc5277e9c77dc0609e40a218ee286c362da0` |
+| 558 | `site-v2/network/raed-alexan.html` | `424c279ba299114ccd12272aea7ecd1e3cf094d561da6112cc1665e81d12d481` | `2712c23dbc3edb9cc74652e63e71fb063e17046c702fa4a4968574c0a30a5185` |
+| 559 | `site-v2/network/rohlander-beteiligungen.html` | `231d392a230dc7f54f8e34112349ab348af675fe566e9abed2dbcfb68295f669` | `88b84c2b77108a84a81039b86231981b395804856a62b7c2a0557ab2c1682494` |
+| 560 | `site-v2/network/rolland-greg-raven.html` | `4dcdb49e29740d97ef8fbed29fd2d609d44a29eb678f9e46d15430ea38426435` | `a5791501aa289288838151aaf6b9056cfd222026a2e058923405369c7690310f` |
+| 561 | `site-v2/network/ryan-detert.html` | `d4a3e8e1c6404d0a3e88e123f1ca0b1fddb1d0d56203fda402cd60cc8535fed3` | `a6b6b155b128d522b4e792c80cbdae21b063a25eaabb89b57ba29d9f714f7d80` |
+| 562 | `site-v2/network/ryan-duarte.html` | `946889ffdddee73039db89c50589d3e91bdb26f69cd30758f5bb22a495774f77` | `2e921bec5d33254034638b7adcd74fa23c5e97d3a5d7dcbf7dd489487b2dd788` |
+| 563 | `site-v2/network/saad.html` | `9a84412daa5afe5ae27931557e6e76f63546241845c6f3173a3096938a094acb` | `63fd5c019be49f8cfca3304d85db35e631aa4dcaedac095a25cd9bc28faaf74d` |
+| 564 | `site-v2/network/scott-taylor.html` | `d58102e5721e5d690a0362464da5b5eda1a0fbbb6486cd86da6bd3ccad364895` | `8258d67d1cdf41b9848b903f4251022a0fb5896cf2b8f9b782289be3edc64ab6` |
+| 565 | `site-v2/network/shrey-shah.html` | `df362ac2cf9d06a4e9ed19763cca07c7c1976994f13b4520ea48c7559d0a8808` | `31daeeb52ae361aa2422001293514960329dc200d93f9d28cff3eccefaa08bf4` |
+| 566 | `site-v2/network/the-kingdom-of-iron.html` | `f41e2730e26a9d97a352e848a78f5792770fa7c82b2108934f6b1a6157e900be` | `38fb8f2c269e86137238732307ad1e54f3c5c08b1b3121fe776eae9de9f71674` |
+| 567 | `site-v2/network/theophilus.html` | `b574088547caba7158a706899955c63f3adaef2e7fb31f73c20436a08c167e91` | `0328cfa0b42746e1aece78c9460f903e5edf781a41e7ee17b4783b4d2c0f5239` |
+| 568 | `site-v2/network/tier-1-solar.html` | `55f7c126d7c609186d115b87e77df45a7d87e7dcf39ac3e99f8fade223ba5b54` | `5c47f72bd01c3fb377697f5246bedef1b59eab8d8da0cafc899603f375b92725` |
+| 569 | `site-v2/network/victoria.html` | `4272f0a8c6b4e7a45354974757bb41038b67e1994b0b0cf9e7cc6f50d89242f5` | `3da65f53033be737b5a472426ed82af136e7b8b73f0e828b2752aadb3e2e09ca` |
+| 570 | `site-v2/network/virginia-attorney-general.html` | `1c6da845f1097f84d8021db5133722631576c02bbdb15c49d725d2156af8e87e` | `81cd15e0c80766c51ece3bd3a8503c1ab656ca181b0e0b1c73809b5e9d945556` |
+| 571 | `site-v2/network/wjla-abc7.html` | `705aa782dc7fe7aa2caa371aae39b4cb914bf479dbc016547be521ac2ab3f57c` | `e4f3d9bd444b9191304f40257f2bd265456e991d0626e53df271361d6d6a0f78` |
+| 572 | `site-v2/network/world-of-s-group.html` | `cb7ba9e1a6f03687f826391d0f35f57d70abd5277b611769c128696dc7d654c6` | `13ee65e31ba3dee188c6fb528ad9287ca62eb9bc81735ec05fbc15b22f857b9e` |
+| 573 | `site-v2/index.html` | `c5f32191025c5ac3fff8bbfd64446309a7a24bd9d3bdae72da1c3508f78b6325` | `9c9ab4d5bae6528495948cbc87f381c9cfcfbc6cdb80c7dc4c853342ec9b1b1a` |
+
+**PENDING CHAIN HEAD (L573, effective on push): `9c9ab4d5bae6528495948cbc87f381c9cfcfbc6cdb80c7dc4c853342ec9b1b1a`** — when the push carrying the Documents batch (as finalized), the Readability pass, the Wall of Refusals, and this upgrade executes, this head supersedes the L476 head for the package as extended; until then L476 governs as the published head, and every prior head remains the correct head of its own preserved section.
+
