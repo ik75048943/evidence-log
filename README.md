@@ -5,7 +5,15 @@ WEBSITE-BUILD-ORDER.md (evidence-log-send-2026-12-13). Contents:
 
 PUBLISHED (corrected December 15, 2026): this `site-v2/` tree IS the published
 site — it is live at https://ik75048943.github.io/evidence-log/ — and further
-batches stage here before each push. (This note corrects the December 14, 2026
+batches stage here before each push.
+
+CORRECTED December 16, 2026 (naming rule): the Network section was rebuilt to
+the standing naming rule — public pages name only the respondent, the persons
+the settled record identifies, counsel of record, officials by office, and the
+names printed inside the respondent's own paper; every other individual was
+removed from publication and is carried by role and count only. Removed names
+stand in the internal network map in custody; nothing was deleted from the
+record. (This note corrects the December 14, 2026
 staging note above, which said nothing in this tree was published yet.)
 
 - `index.html` — the public record notice page (expanded December 14, 2026: timeline, record, respondent, apparatus, asserted-grounds, and hash-chain sections; the printed evidence-log PDF hash corrected to the current file, 8743bbdf…)
