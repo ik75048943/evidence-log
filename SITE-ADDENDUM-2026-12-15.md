@@ -66,3 +66,11 @@ xai, perplexity, deepseek, linkedin, public).
 - `site-v2/strike.html` revised: counters refreshed (119 register, 0 sends Dec 16, running total 93, 0 substantive company replies, 77 answers cataloged), Dec 16 daily-totals row added, LAST UPDATED — DECEMBER 16, 2026. Chained at L690; new head `c53e8616f3c8ec7d352bf2157d3067fe4b0c4eaed9e7c57a569dd6561bbabcc1`. Surname scan ZERO.
 - `site-v2/chain.html` updated to the L690 head. Both CHAIN-MANIFEST.md copies extended.
 - Publish pending: strike.html + chain.html + CHAIN-MANIFEST.md + this addendum to ik75048943/evidence-log via browser.
+
+---
+
+## Daily Strike Refresh — December 18, 2026
+
+- `site-v2/strike.html` revised: counters refreshed (163 register, T57–T219, next T220; 12 sends Dec 18 — T208–T219 handed to the mail worker, delivery pending its confirmation; running total 123; 0 substantive company replies; 82 answers cataloged, including the five OpenAI non-answers of Dec 17–18, cases 23102798 / 23105151 / 23112276 / 23104652), waves table extended (Dec 16 daily T179–T182; Dec 17 daily T191–T201 and appeal T202–T203; Dec 18 GitHub package T206 and daily T208–T219), daily-totals rows added for Dec 16 (4 → 97), Dec 17 (13 → 110) and Dec 18 (13 → 123), LAST UPDATED — DECEMBER 18, 2026. Surname scan ZERO.
+- Chained at L888; new head `5082df37bf7dd57be6135661ac856fee42163a6cd89e0c5e4ab1dd9eed9fd0a9` (strike.html SHA-256 `447d757ad1e788afeb8e29a7c5352d4a768a9be44de84e91b4869b6a10d81b53`). `site-v2/chain.html` updated to the L888 head. Both CHAIN-MANIFEST.md copies extended.
+- Publish: strike.html + chain.html + CHAIN-MANIFEST.md + this addendum to ik75048943/evidence-log via browser — attempted by the Dec 18 daily run; if the push does not land, the staged tree is the record and the published head remains L692.
