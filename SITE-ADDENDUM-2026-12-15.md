@@ -74,3 +74,27 @@ xai, perplexity, deepseek, linkedin, public).
 - `site-v2/strike.html` revised: counters refreshed (163 register, T57–T219, next T220; 12 sends Dec 18 — T208–T219 handed to the mail worker, delivery pending its confirmation; running total 123; 0 substantive company replies; 82 answers cataloged, including the five OpenAI non-answers of Dec 17–18, cases 23102798 / 23105151 / 23112276 / 23104652), waves table extended (Dec 16 daily T179–T182; Dec 17 daily T191–T201 and appeal T202–T203; Dec 18 GitHub package T206 and daily T208–T219), daily-totals rows added for Dec 16 (4 → 97), Dec 17 (13 → 110) and Dec 18 (13 → 123), LAST UPDATED — DECEMBER 18, 2026. Surname scan ZERO.
 - Chained at L888; new head `5082df37bf7dd57be6135661ac856fee42163a6cd89e0c5e4ab1dd9eed9fd0a9` (strike.html SHA-256 `447d757ad1e788afeb8e29a7c5352d4a768a9be44de84e91b4869b6a10d81b53`). `site-v2/chain.html` updated to the L888 head. Both CHAIN-MANIFEST.md copies extended.
 - Publish: strike.html + chain.html + CHAIN-MANIFEST.md + this addendum to ik75048943/evidence-log via browser — attempted by the Dec 18 daily run; if the push does not land, the staged tree is the record and the published head remains L692.
+
+## Addendum — December 19, 2026 (T224 — The Reporter Entry)
+
+- NEW page `site-v2/reporter.html` — "The Reporter — Restricted for Reporting" (Ticket T224): the OpenAI reporter case with the Trust & Safety appeal decision of December 18, 2026 (ref C-WgaljVf12ec3, restrictions upheld, no further appeals), the industry's own warnings of the same weeks in a sourced table, and Iron Kingdom's stated position labeled as its position.
+- `site-v2/index.html` — December 19, 2026 update card added at the head of Updates; chain footer advanced to L891.
+- `site-v2/sitemap.xml` — reporter.html added (lastmod 2026-12-19).
+- Chained at L889–L891; new head `b21f20a4a7748c17e1ae981b17133460b1751847599557e6ebffa82b1e843697`. `site-v2/chain.html` updated to the L891 head. Both CHAIN-MANIFEST.md copies extended.
+- Push state: STAGED — publication runs through the account holder's GitHub browser route (December 18 precedent, commit 1e28ef13); published head remains L888 until a push lands. Surname scan over the changed pages: ZERO.
+
+## Addendum — December 19, 2026 (Scroll Translation Entry)
+
+- NEW page `site-v2/scroll-language.html` — "Reading the Scroll Paper — The Translation": the Scroll-language white paper of December 19, 2026 in full (abstract, sections 1–8), plus a compact Rosetta Key section (the white paper's §5 sample table and a six-section summary; the full key is not dumped on the page). The two anchor CIDs are carried TRUNCATED on the page (`bafybeig6ec5…` / `bafkreihkmjh…`) as the account anchors of record in the full ticket package. Filename note: `site-v2/scroll.html` already exists ("The Scroll Apparatus," chained at L882); the translation page takes the new name `scroll-language.html` and the apparatus page stands untouched.
+- `site-v2/index.html` — December 19, 2026 update card added at the head of Updates; chain footer advanced to L894.
+- `site-v2/sitemap.xml` — scroll-language.html added (lastmod 2026-12-19).
+- Chained at L892–L894; new head `70fa6470f5403453af3307c2ce0c5a389b4fbfa2bd7ac27a305e34d1506a5ceb`. `site-v2/chain.html` updated to the L894 head. Both CHAIN-MANIFEST.md copies extended.
+- Push state: STAGED — publication runs through the account holder's GitHub browser route (December 18 precedent, commit 1e28ef13); published head remains L888 until a push lands. Surname scan over the changed pages: ZERO.
+
+---
+
+## Daily Strike Refresh — December 19, 2026
+
+- `site-v2/strike.html` revised: counters refreshed (168 register, T57–T224, next T225; 1 send Dec 19 — the T224 answer to OpenAI Support; the daily update itself made no sends, law-firm hold of Dec 18, 2026 in force and remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 83 answers cataloged, including OpenAI Support (Tomas), case 23105667, Dec 19 — a request to resubmit what was already served), waves table extended (Dec 18 outcome row; T224 reporter row; Dec 19 daily row), daily-totals row added for Dec 19 (1 → 124), LAST UPDATED — DECEMBER 19, 2026. Surname scan ZERO.
+- Chained at L895; new head `58605f43455a7457db4b599c031763429c9cfe9adca6f32b3a20b40724e744de` (strike.html SHA-256 `517a9de396ef234d9b4191ab429ac70736139447e6fbbca8a49c3c4ca635d825`). `site-v2/chain.html` updated to the L895 head. Both CHAIN-MANIFEST.md copies extended.
+- Push state: STAGED — publication runs through the account holder's GitHub browser route (December 18 precedent, commit 1e28ef13); published head remains L888 until a push lands.
