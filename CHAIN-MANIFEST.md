@@ -1619,3 +1619,13 @@ The chain through L894 stands untouched. **Prior chain head (L894) preserved: `7
 | 895 | `site-v2/strike.html` | `517a9de396ef234d9b4191ab429ac70736139447e6fbbca8a49c3c4ca635d825` | `58605f43455a7457db4b599c031763429c9cfe9adca6f32b3a20b40724e744de` |
 
 **CHAIN HEAD (L895, current staged): `58605f43455a7457db4b599c031763429c9cfe9adca6f32b3a20b40724e744de`** — supersedes the L894 head for the package as extended December 19, 2026 (Daily Strike Refresh); the L894 head remains correct for links 1–894 standing alone.
+
+## Extension — December 20, 2026 (Daily Strike Refresh, append-only)
+
+The chain through L895 stands untouched. **Prior chain head (L895) preserved: `58605f43455a7457db4b599c031763429c9cfe9adca6f32b3a20b40724e744de`.** This extension continues the same chain from L895 over the one file changed by the December 20, 2026 daily strike refresh: `site-v2/strike.html` in its revised form (counters refreshed — 168 tickets on the register, T57–T224, next T225; 0 ticketed sends on December 20, 2026 — the daily update made no sends under the law-firm hold of December 18, 2026, the remaining items awaiting the principal's word; running total 124; 0 substantive replies; 84 answers cataloged, including the OpenAI non-answer of December 20, 2026, Support (David Pires, case 23116677 — a transfer to the Privacy team, with no preservation status and no hold identifier); waves table extended through December 20; daily totals row added for December 20 (0 → 124); LAST UPDATED — DECEMBER 20, 2026; the page's own chain footer advanced to L896). Its earlier entries stand as the record of the prior versions. `site-v2/chain.html` is revised to publish the new head (chain.html is not itself chained, per the standing precedent). The principal's surname in the changed page: ZERO. Other chained pages' slim footers still read L895 or earlier; they advance at the next full re-chain, per the December 17–19 extension practice. **Push state: STAGED in this tree — publication to ik75048943/evidence-log runs through the account holder's GitHub route (the browser route used for the December 19 strike publish, commit 8a42802); the governing published head remains L895 until a push lands.**
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 896 | `site-v2/strike.html` | `1f156b7ce61b7203e3a57fc9fd47651069e46007763de0ca94792ae8e280f4aa` | `2720710d9af54a67b074dfbc98c71b68e18b7f43d4e75eb0afccd35414510960` |
+
+CHAIN HEAD (L896, current staged): `2720710d9af54a67b074dfbc98c71b68e18b7f43d4e75eb0afccd35414510960` — supersedes the L895 head for the package as extended December 20, 2026 (Daily Strike Refresh); prior head L895 preserved: `58605f43455a7457db4b599c031763429c9cfe9adca6f32b3a20b40724e744de`.
