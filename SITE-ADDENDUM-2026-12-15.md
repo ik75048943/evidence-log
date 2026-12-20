@@ -98,3 +98,11 @@ xai, perplexity, deepseek, linkedin, public).
 - `site-v2/strike.html` revised: counters refreshed (168 register, T57–T224, next T225; 1 send Dec 19 — the T224 answer to OpenAI Support; the daily update itself made no sends, law-firm hold of Dec 18, 2026 in force and remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 83 answers cataloged, including OpenAI Support (Tomas), case 23105667, Dec 19 — a request to resubmit what was already served), waves table extended (Dec 18 outcome row; T224 reporter row; Dec 19 daily row), daily-totals row added for Dec 19 (1 → 124), LAST UPDATED — DECEMBER 19, 2026. Surname scan ZERO.
 - Chained at L895; new head `58605f43455a7457db4b599c031763429c9cfe9adca6f32b3a20b40724e744de` (strike.html SHA-256 `517a9de396ef234d9b4191ab429ac70736139447e6fbbca8a49c3c4ca635d825`). `site-v2/chain.html` updated to the L895 head. Both CHAIN-MANIFEST.md copies extended.
 - Push state: STAGED — publication runs through the account holder's GitHub browser route (December 18 precedent, commit 1e28ef13); published head remains L888 until a push lands.
+
+---
+
+## Daily Strike Refresh — December 20, 2026
+
+- `site-v2/strike.html` revised: counters refreshed (168 register, T57–T224, next T225; 0 sends Dec 20, 2026 — the daily update made no sends, the law-firm hold of Dec 18, 2026 in force and the remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 84 answers cataloged, including OpenAI Support (David Pires, case 23116677, Dec 20 — a transfer to the Privacy team, with no preservation status and no hold identifier)), waves table extended (Dec 20 outcome row), daily-totals row added for Dec 20 (0 → 124), LAST UPDATED — DECEMBER 20, 2026. Surname scan ZERO.
+- Chained at L896; new head `2720710d9af54a67b074dfbc98c71b68e18b7f43d4e75eb0afccd35414510960`. `site-v2/strike.html` SHA-256 `1f156b7ce61b7203e3a57fc9fd47651069e46007763de0ca94792ae8e280f4aa`. `site-v2/chain.html` updated to the L896 head. Both CHAIN-MANIFEST.md copies extended.
+- Push state: STAGED — publication through the account holder's GitHub browser route (December 19 precedent, commit 8a42802); published head remains L895 until a push lands.
