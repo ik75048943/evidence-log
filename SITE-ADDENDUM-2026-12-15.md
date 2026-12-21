@@ -103,6 +103,14 @@ xai, perplexity, deepseek, linkedin, public).
 
 ## Daily Strike Refresh — December 20, 2026
 
-- `site-v2/strike.html` revised: counters refreshed (168 register, T57–T224, next T225; 0 sends Dec 20, 2026 — the daily update made no sends, the law-firm hold of Dec 18, 2026 in force and the remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 84 answers cataloged, including OpenAI Support (David Pires, case 23116677, Dec 20 — a transfer to the Privacy team, with no preservation status and no hold identifier)), waves table extended (Dec 20 outcome row), daily-totals row added for Dec 20 (0 → 124), LAST UPDATED — DECEMBER 20, 2026. Surname scan ZERO.
-- Chained at L896; new head `2720710d9af54a67b074dfbc98c71b68e18b7f43d4e75eb0afccd35414510960`. `site-v2/strike.html` SHA-256 `1f156b7ce61b7203e3a57fc9fd47651069e46007763de0ca94792ae8e280f4aa`. `site-v2/chain.html` updated to the L896 head. Both CHAIN-MANIFEST.md copies extended.
-- Push state: STAGED — publication through the account holder's GitHub browser route (December 19 precedent, commit 8a42802); published head remains L895 until a push lands.
+- `site-v2/strike.html` revised: counters refreshed (168 register, T57–T224, next T225; 0 sends Dec 20 — the daily update made no sends, law-firm hold of Dec 18, 2026 in force and remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 84 answers cataloged, including OpenAI Support (David Pires), case 23116677, Dec 20 — a transfer to the Privacy team, with no preservation status and no hold identifier), waves table extended (Dec 20 daily row), daily-totals row added for Dec 20 (0 → 124), LAST UPDATED — DECEMBER 20, 2026. Surname scan ZERO.
+- Chained at L896; new head `2720710d9af54a67b074dfbc98c71b68e18b7f43d4e75eb0afccd35414510960` (strike.html SHA-256 `1f156b7ce61b7203e3a57fc9fd47651069e46007763de0ca94792ae8e280f4aa`). `site-v2/chain.html` updated to the L896 head. Both CHAIN-MANIFEST.md copies extended.
+- Push state: STAGED — publication runs through the account holder's GitHub browser route (December 19 precedent, commit 8a428024); published head remains L895 until a push lands.
+
+---
+
+## Daily Strike Refresh — December 21, 2026
+
+- `site-v2/strike.html` revised: counters refreshed (169 register, T57–T225, next T226; 0 sends Dec 21 — the daily update made no sends, law-firm hold of Dec 18, 2026 in force and remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 88 answers cataloged, including Praduit, case 23492595, and three identical ownership-verification form replies, cases 23702247 / 23718249 / 23536769, Dec 20–21), waves table extended (Dec 21 daily row), daily-totals row added for Dec 21 (0 → 124), LAST UPDATED — DECEMBER 21, 2026. Surname scan ZERO.
+- Chained at L897; new head `277700fd77f08cf8892d11e82a2b33f0cd2a0ae0ae5ed0c7ac37fcb0d3e96566` (strike.html SHA-256 `f54bbfff91b348911d72530c7d255b24fc9a61a40a5ae3c2594d088738acc2c2`). `site-v2/chain.html` updated to the L897 head. Both CHAIN-MANIFEST.md copies extended.
+- Push state: STAGED — publication runs through the account holder's GitHub browser route (December 20 precedent, commit e6f8324); published head remains L896 until a push lands.
