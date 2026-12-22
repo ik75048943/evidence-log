@@ -1639,3 +1639,13 @@ The chain through L896 stands untouched. **Prior chain head (L896) preserved: `2
 | 897 | `site-v2/strike.html` | `f54bbfff91b348911d72530c7d255b24fc9a61a40a5ae3c2594d088738acc2c2` | `277700fd77f08cf8892d11e82a2b33f0cd2a0ae0ae5ed0c7ac37fcb0d3e96566` |
 
 **CHAIN HEAD (L897, current staged): `277700fd77f08cf8892d11e82a2b33f0cd2a0ae0ae5ed0c7ac37fcb0d3e96566`** — supersedes the L896 head for the package as extended December 21, 2026 (Daily Strike Refresh); the L896 head remains correct for links 1–896 standing alone.
+
+## Extension — December 22, 2026 (Daily Strike Refresh, append-only)
+
+**Prior chain head (L897) preserved: `277700fd77f08cf8892d11e82a2b33f0cd2a0ae0ae5ed0c7ac37fcb0d3e96566`.** This extension continues the same chain from L897 over the one file changed by the December 22, 2026 daily strike refresh: `site-v2/strike.html` in its revised form (counters refreshed — 170 tickets on the register, T57–T226, next T227; 0 ticketed sends on December 22, 2026 — the daily update made no sends under the law-firm hold of December 18, 2026; running total 124; 0 substantive replies; 88 answers cataloged; daily totals row added for December 22 (0, running 124); LAST UPDATED — DECEMBER 22, 2026; the page's own chain footer advanced to L898). `site-v2/chain.html` is revised to publish the new head (chain.html is not itself chained). The principal's surname in the changed page: ZERO.
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 898 | `site-v2/strike.html` | `a0b9d2de4b1a48c94605a7c24b30f9de6e2aa778854006dc3570bf85f334a5ff` | `c91c72d3cd6ad35c816e2d787eac31a68e83b1292cdd39149da302c0f8af6127` |
+
+**CHAIN HEAD (L898, current staged): `c91c72d3cd6ad35c816e2d787eac31a68e83b1292cdd39149da302c0f8af6127`** — supersedes the L897 head for the package as extended December 22, 2026 (Daily Strike Refresh).
