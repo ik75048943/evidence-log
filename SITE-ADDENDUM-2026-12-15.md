@@ -116,3 +116,10 @@ xai, perplexity, deepseek, linkedin, public).
 - Push state: STAGED — publication runs through the account holder's GitHub browser route (December 20 precedent, commit e6f8324); published head remains L896 until a push lands.
 
 - Dec 22, 2026 daily strike refresh: 170 tickets (T57–T226, next T227), 0 sends Dec 22 (law-firm hold stands), running total 124, 0 substantive replies, 88 answers cataloged. Chained at L898; new head `c91c72d3cd6ad35c816e2d787eac31a68e83b1292cdd39149da302c0f8af6127` (strike.html SHA-256 `a0b9d2de4b1a48c94605a7c24b30f9de6e2aa778854006dc3570bf85f334a5ff`). `site-v2/chain.html` updated to the L898 head. Both CHAIN-MANIFEST.md copies extended.
+
+---
+## Daily Strike Refresh — December 23, 2026
+
+- `site-v2/strike.html` revised: counters refreshed (170 register, T57–T226, next T227; 0 sends Dec 23 — the daily update made no sends, law-firm hold of Dec 18, 2026 in force and remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 88 answers cataloged), waves table extended (Dec 22 and Dec 23 daily rows), daily-totals row added for Dec 23 (0 → 124), LAST UPDATED — DECEMBER 23, 2026. Surname scan ZERO.
+- Chained at L899; new head `ccad7d6b97fd0826383c44e234f237bfde42a20e99d551b07a461c404a11630b` (strike.html SHA-256 `a87c8152fd4544f076fbcbc44c9f4a070075b8efba14e381a612abd61c05d0b3`). `site-v2/chain.html` updated to the L899 head. Both CHAIN-MANIFEST.md copies extended.
+- Push state: STAGED — publication runs through the account holder's GitHub browser route; published head remains L898 until a push lands.
