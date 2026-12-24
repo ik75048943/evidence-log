@@ -123,3 +123,10 @@ xai, perplexity, deepseek, linkedin, public).
 - `site-v2/strike.html` revised: counters refreshed (170 register, T57–T226, next T227; 0 sends Dec 23 — the daily update made no sends, law-firm hold of Dec 18, 2026 in force and remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 88 answers cataloged), waves table extended (Dec 22 and Dec 23 daily rows), daily-totals row added for Dec 23 (0 → 124), LAST UPDATED — DECEMBER 23, 2026. Surname scan ZERO.
 - Chained at L899; new head `ccad7d6b97fd0826383c44e234f237bfde42a20e99d551b07a461c404a11630b` (strike.html SHA-256 `a87c8152fd4544f076fbcbc44c9f4a070075b8efba14e381a612abd61c05d0b3`). `site-v2/chain.html` updated to the L899 head. Both CHAIN-MANIFEST.md copies extended.
 - Push state: STAGED — publication runs through the account holder's GitHub browser route; published head remains L898 until a push lands.
+
+---
+## Daily Strike Refresh — December 24, 2026
+
+- `site-v2/strike.html` revised: counters refreshed (170 register, T57–T226, next T227; 0 sends Dec 24 — the daily update made no sends, law-firm hold of Dec 18, 2026 in force and remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 89 answers cataloged, including OpenAI Privacy, case 23863689, Dec 23 — another identical account-ownership-verification form reply, no preservation status, no hold identifier), waves table extended (Dec 24 daily row), daily-totals row added for Dec 24 (0 → 124), LAST UPDATED — DECEMBER 24, 2026. Surname scan ZERO.
+- Chained at L900; new head `58a3b157391df5929f7b2d56936a0122ffd1a4638e1e33aecec129a1b274cc80` (strike.html SHA-256 `8af57617e78263f9f2e98a39dc5b8d04f3bfc1143d0f03426001294f61455efa`). `site-v2/chain.html` updated to the L900 head. Both CHAIN-MANIFEST.md copies extended (parent copy also brought forward with the Dec 23 L899 block it was missing).
+- Push state: STAGED — publication to ik75048943/evidence-log via the browser is attempted by the Dec 24 daily run; published head remains L899 until a push lands.

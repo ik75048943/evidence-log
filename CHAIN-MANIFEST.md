@@ -1659,3 +1659,13 @@ The chain through L898 stands untouched. **Prior chain head (L898) preserved: `c
 | 899 | `site-v2/strike.html` | `a87c8152fd4544f076fbcbc44c9f4a070075b8efba14e381a612abd61c05d0b3` | `ccad7d6b97fd0826383c44e234f237bfde42a20e99d551b07a461c404a11630b` |
 
 **CHAIN HEAD (L899, current staged): `ccad7d6b97fd0826383c44e234f237bfde42a20e99d551b07a461c404a11630b`** — supersedes the L898 head for the package as extended December 23, 2026 (Daily Strike Refresh); the L898 head remains correct for links 1–898 standing alone.
+
+## Extension — December 24, 2026 (Daily Strike Refresh, append-only)
+
+The chain through L899 stands untouched. **Prior chain head (L899) preserved: `ccad7d6b97fd0826383c44e234f237bfde42a20e99d551b07a461c404a11630b`.** This extension continues the same chain from L899 over the one file changed by the December 24, 2026 daily strike refresh: `site-v2/strike.html` in its revised form (counters refreshed — 170 tickets on the register, T57–T226, next T227; 0 ticketed sends on December 24, 2026 — the daily update made no sends under the law-firm hold of December 18, 2026; running total 124; 0 substantive replies; 89 answers cataloged, including the OpenAI Privacy non-answer of December 23, 2026, case 23863689, an identical account-ownership-verification form reply with no preservation status and no hold identifier; waves table extended through December 24; daily totals row added for December 24 (0, running 124); LAST UPDATED — DECEMBER 24, 2026; the page's own chain footer advanced to L900). Its earlier entries stand as the record of the prior versions. `site-v2/chain.html` is revised to publish the new head (chain.html is not itself chained, per the standing precedent). The principal's surname in the changed page: ZERO. Other chained pages' slim footers still read L899 or earlier; they advance at the next full re-chain, per the December 17–23 extension practice. **Push state: STAGED in this tree — publication to ik75048943/evidence-log is attempted by the December 24, 2026 daily run via the browser; the governing published head remains L899 until a push lands.**
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 900 | `site-v2/strike.html` | `8af57617e78263f9f2e98a39dc5b8d04f3bfc1143d0f03426001294f61455efa` | `58a3b157391df5929f7b2d56936a0122ffd1a4638e1e33aecec129a1b274cc80` |
+
+**CHAIN HEAD (L900, current staged): `58a3b157391df5929f7b2d56936a0122ffd1a4638e1e33aecec129a1b274cc80`** — supersedes the L899 head for the package as extended December 24, 2026 (Daily Strike Refresh); the L899 head remains correct for links 1–899 standing alone.
