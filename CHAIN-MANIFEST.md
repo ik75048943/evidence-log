@@ -1699,3 +1699,13 @@ The chain through L902 stands untouched. **Prior chain head (L902) preserved: `4
 | 903 | `site-v2/strike.html` | `fb7844a1eb6c337abaca68cb9038cb86139305a86f6459e4c689e109cca31bf5` | `156a1d3d951712be21532545d341c5cd15b894b8fc509caaab15ad0f7b98dcaf` |
 
 **CHAIN HEAD (L903, current staged): `156a1d3d951712be21532545d341c5cd15b894b8fc509caaab15ad0f7b98dcaf`** — supersedes the L902 head for the package as extended December 27, 2026 (Daily Strike Refresh); the L902 head remains correct for links 1–902 standing alone.
+
+## Extension — December 28, 2026 (Daily Strike Refresh, append-only)
+
+The chain through L903 stands untouched. **Prior chain head (L903) preserved: `156a1d3d951712be21532545d341c5cd15b894b8fc509caaab15ad0f7b98dcaf`.** This extension continues the same chain from L903 over the one file changed by the December 28, 2026 daily strike refresh: `site-v2/strike.html` in its revised form (counters refreshed — 170 tickets on the register, T57–T226, next T227; 0 ticketed sends on December 28, 2026 — the daily update made no sends under the law-firm hold of December 18, 2026; running total 124; 0 substantive replies; 94 answers cataloged, unchanged — no new OpenAI Privacy form reply since case 24328054, December 26, 2026; only automatic OpenAI acknowledgments on the Privacy track, December 27–28, machinery only; waves table extended through December 28; daily totals row added for December 28 (0, running 124); LAST UPDATED — DECEMBER 28, 2026; the page's own chain footer advanced to L904). Its earlier entries stand as the record of the prior versions. `site-v2/chain.html` is revised to publish the new head (chain.html is not itself chained, per the standing precedent). The principal's surname in the changed page: ZERO. Other chained pages' slim footers still read L903 or earlier; they advance at the next full re-chain, per the December 17–27 extension practice. **Push state: STAGED in this tree — publication to ik75048943/evidence-log is attempted by the December 28, 2026 daily run via the browser; the governing published head remains L903 until a push lands.**
+
+| # | File | SHA-256 (file) | Link L(n) |
+|---|---|---|---|
+| 904 | `site-v2/strike.html` | `d3f541cb2c4073cf9fa460fe1b9905f19c96a49b75bf2ac64aed97b009eda12c` | `1383b85a45893e0ba833aaccc15cbb6099e08753bad89b673f29de88f85cb4ff` |
+
+**CHAIN HEAD (L904, current staged): `1383b85a45893e0ba833aaccc15cbb6099e08753bad89b673f29de88f85cb4ff`** — supersedes the L903 head for the package as extended December 28, 2026 (Daily Strike Refresh); the L903 head remains correct for links 1–903 standing alone.

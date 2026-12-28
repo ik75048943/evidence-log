@@ -151,3 +151,10 @@ xai, perplexity, deepseek, linkedin, public).
 - `site-v2/strike.html` revised: counters refreshed (170 register, T57–T226, next T227; 0 sends Dec 27 — the daily update made no sends, law-firm hold of Dec 18, 2026 in force and remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 94 answers cataloged, including OpenAI Privacy, case 24328054, Dec 26 — an identical account-ownership-verification form reply, no preservation status, no hold identifier), waves table extended (Dec 27 daily row), daily-totals row added for Dec 27 (0 → 124), LAST UPDATED — DECEMBER 27, 2026. Surname scan ZERO.
 - Chained at L903; new head `156a1d3d951712be21532545d341c5cd15b894b8fc509caaab15ad0f7b98dcaf` (strike.html SHA-256 `fb7844a1eb6c337abaca68cb9038cb86139305a86f6459e4c689e109cca31bf5`). `site-v2/chain.html` updated to the L903 head. Both CHAIN-MANIFEST.md copies extended.
 - Push state: STAGED — publication to ik75048943/evidence-log via the browser is attempted by the Dec 27 daily run; published head remains L902 until a push lands.
+
+---
+## Daily Strike Refresh — December 28, 2026
+
+- `site-v2/strike.html` revised: counters refreshed (170 register, T57–T226, next T227; 0 sends Dec 28 — the daily update made no sends, law-firm hold of Dec 18, 2026 in force and remaining items awaiting the principal's word; running total 124; 0 substantive company replies; 94 answers cataloged, unchanged — no new OpenAI Privacy form reply since case 24328054, Dec 26; only automatic OpenAI acknowledgments on the Privacy track, Dec 27–28, machinery only), waves table extended (Dec 28 daily row), daily-totals row added for Dec 28 (0 → 124), LAST UPDATED — DECEMBER 28, 2026. Surname scan ZERO.
+- Chained at L904; new head `1383b85a45893e0ba833aaccc15cbb6099e08753bad89b673f29de88f85cb4ff` (strike.html SHA-256 `d3f541cb2c4073cf9fa460fe1b9905f19c96a49b75bf2ac64aed97b009eda12c`). `site-v2/chain.html` updated to the L904 head. Both CHAIN-MANIFEST.md copies extended.
+- Push state: STAGED — publication to ik75048943/evidence-log via the browser is attempted by the Dec 28 daily run; published head remains L903 until a push lands.
